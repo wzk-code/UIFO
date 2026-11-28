@@ -8,8 +8,6 @@ UIFO: Programmable Packet Scheduling with Class-Level Dynamic Reordering, Comput
 
 A Grouped Sorting Queue Supporting Dynamic Updates for Timer Management in High-Speed Network Interface Cards, IEEE transactions on Computers.
 
-======================================================================================================================================================
-
 This directory holds a frozen revision of the UIFO scheduling structure under the `piuo` project (`uifo_top3`, v1.5, Code Freezed). The v1.5 revision splits the original single enqueue port into two independent paths:
 
 - **Class update path** (`update_class_valid_0_i / update_class_id_0_i / update_class_rank_0_i`) writes the UG-PQ: it registers (or refreshes) the rank of a class without touching the element store.
