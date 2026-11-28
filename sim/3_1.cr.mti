@@ -1,0 +1,123 @@
+C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/tree_last_level.v {1 {vlog -work work -vopt -stats=none C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/tree_last_level.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module tree_last_level
+
+Top level modules:
+	tree_last_level
+
+} {} {}} C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/pifo_class_tree.v {1 {vlog -work work -vopt -stats=none C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/pifo_class_tree.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module pifo_class_tree
+
+Top level modules:
+	pifo_class_tree
+
+} {} {}} C:/Phd/project/piuo/uifo_3_1/uifo/ug_pq/ug_pq.v {1 {vlog -work work -vopt -stats=none C:/Phd/project/piuo/uifo_3_1/uifo/ug_pq/ug_pq.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module ug_pq
+
+Top level modules:
+	ug_pq
+
+} {} {}} C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/tree_class_level.v {1 {vlog -work work -vopt -stats=none C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/tree_class_level.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module tree_class_level
+
+Top level modules:
+	tree_class_level
+
+} {} {}} C:/Phd/project/piuo/uifo_3_1/uifo/ug_pq/ug_pq_systolic_block.v {1 {vlog -work work -vopt -stats=none C:/Phd/project/piuo/uifo_3_1/uifo/ug_pq/ug_pq_systolic_block.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module ug_pq_systolic_block
+
+Top level modules:
+	ug_pq_systolic_block
+
+} {} {}} C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/multi_list.v {1 {vlog -work work -vopt -stats=none C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/multi_list.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module multi_list
+
+Top level modules:
+	multi_list
+
+} {} {}} C:/Phd/project/piuo/uifo_3_1/uifo_top_tb.sv {2 {vlog -work work -vopt -sv -stats=none C:/Phd/project/piuo/uifo_3_1/uifo_top_tb.sv
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module uifo_top_tb
+** Warning: C:/Phd/project/piuo/uifo_3_1/uifo_top_tb.sv(177): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+** Warning: C:/Phd/project/piuo/uifo_3_1/uifo_top_tb.sv(198): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+** Warning: C:/Phd/project/piuo/uifo_3_1/uifo_top_tb.sv(209): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+** Warning: C:/Phd/project/piuo/uifo_3_1/uifo_top_tb.sv(333): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+** Warning: C:/Phd/project/piuo/uifo_3_1/uifo_top_tb.sv(341): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+** Warning: C:/Phd/project/piuo/uifo_3_1/uifo_top_tb.sv(216): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+** Warning: C:/Phd/project/piuo/uifo_3_1/uifo_top_tb.sv(229): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+** Warning: C:/Phd/project/piuo/uifo_3_1/uifo_top_tb.sv(237): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+** Warning: C:/Phd/project/piuo/uifo_3_1/uifo_top_tb.sv(493): (vlog-2182) 'enqueue_count' might be read before written in always_comb or always @* block.
+** Warning: C:/Phd/project/piuo/uifo_3_1/uifo_top_tb.sv(506): (vlog-2182) 'dequeue_count' might be read before written in always_comb or always @* block.
+
+Top level modules:
+	uifo_top_tb
+
+} {} {}} C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/ffs.sv {1 {vlog -work work -vopt -sv -stats=none C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/ffs.sv
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module ffs
+
+Top level modules:
+	ffs
+
+} {} {}} C:/Phd/project/piuo/uifo_3_1/uifo/uifo_top3.v {1 {vlog -work work -vopt -stats=none C:/Phd/project/piuo/uifo_3_1/uifo/uifo_top3.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module uifo_top3
+
+Top level modules:
+	uifo_top3
+
+} {} {}} C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/tpram.v {1 {vlog -work work -vopt -stats=none C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/tpram.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module tpram
+
+Top level modules:
+	tpram
+
+} {} {}} C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/simple_fifo.v {1 {vlog -work work -vopt -stats=none C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/simple_fifo.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module simple_fifo
+
+Top level modules:
+	simple_fifo
+
+} {} {}} C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/ram_wapper.v {1 {vlog -work work -vopt -stats=none C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/ram_wapper.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module ram_wapper
+
+Top level modules:
+	ram_wapper
+
+} {} {}} C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/index_multi_link.v {1 {vlog -work work -vopt -stats=none C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/index_multi_link.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module index_multi_link
+
+Top level modules:
+	index_multi_link
+
+} {} {}} C:/Phd/project/piuo/uifo_3_1/uifo/ug_pq/ug_pq_shift_block5.v {1 {vlog -work work -vopt -stats=none C:/Phd/project/piuo/uifo_3_1/uifo/ug_pq/ug_pq_shift_block5.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module ug_pq_shift_block5
+
+Top level modules:
+	ug_pq_shift_block5
+
+} {} {}} C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/tree_level.v {1 {vlog -work work -vopt -stats=none C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/tree_level.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module tree_level
+
+Top level modules:
+	tree_level
+
+} {} {}} C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/sync_fifo.v {1 {vlog -work work -vopt -stats=none C:/Phd/project/piuo/uifo_3_1/uifo/pifo_tree/sync_fifo.v
+QuestaSim-64 vlog 10.6c Compiler 2017.07 Jul 26 2017
+-- Compiling module sync_fifo
+
+Top level modules:
+	sync_fifo
+
+} {} {}}

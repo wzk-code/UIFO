@@ -1,0 +1,2 @@
+restart -sv_seed random
+run -all
