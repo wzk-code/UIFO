@@ -2,9 +2,10 @@
 
 UIFO (U-G PIFO / class-level dynamic reordering programmable packet scheduler), version 3.1 — RTL design and QuestaSim simulation directory.
 
-Paper：
+**Paper**
 UIFO: Programmable Packet Scheduling with Class-Level Dynamic Reordering, Computer Networks.
 A Grouped Sorting Queue Supporting Dynamic Updates for Timer Management in High-Speed Network Interface Cards, IEEE transactions on Computers.
+======================================================================================================================================================
 
 This directory holds a frozen revision of the UIFO scheduling structure under the `piuo` project (`uifo_top3`, v1.5, Code Freezed). The v1.5 revision splits the original single enqueue port into two independent paths:
 
