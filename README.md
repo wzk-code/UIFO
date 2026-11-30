@@ -1,6 +1,6 @@
 # uifo
 
-UIFO (U-G PIFO / class-level dynamic reordering programmable packet scheduler), version 3.1 — RTL design and QuestaSim simulation directory.
+UIFO (Update in and First out / class-level dynamic reordering programmable packet scheduler), version 3.1 — RTL design and QuestaSim simulation directory.
 
 **Paper:**
 
