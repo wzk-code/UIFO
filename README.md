@@ -3,10 +3,34 @@
 UIFO (Update in and First out / class-level dynamic reordering programmable packet scheduler), version 3.1 — RTL design and QuestaSim simulation directory.
 
 **Paper:**
-
+If you use Coyote, please cite us:
 UIFO: Programmable Packet Scheduling with Class-Level Dynamic Reordering, Computer Networks.
+@article{WANG2027112988,
+title = {UIFO: Programmable packet scheduling with class-level dynamic reordering},
+journal = {Computer Networks},
+volume = {293},
+pages = {112988},
+year = {2027},
+issn = {1389-1286},
+doi = {https://doi.org/10.1016/j.comnet.2026.112988},
+url = {https://www.sciencedirect.com/science/article/pii/S1389128626010005},
+author = {Zekun Wang and Binghao Yue and Jiangyi Shi and Weitao Pan and Peijun Ma and Yue Hao},
+keywords = {Programmable packet scheduling, Dynamic reordering, Hardware scheduler, Priority Queue, Packet Scheduling algorithms}
+}
 
 A Grouped Sorting Queue Supporting Dynamic Updates for Timer Management in High-Speed Network Interface Cards, IEEE transactions on Computers.
+@ARTICLE{11501942,
+  author={Wang, Zekun and Yue, Binghao and Pan, Weitao and Shi, Jiangyi and Hao, Yue},
+  journal={IEEE Transactions on Computers}, 
+  title={A Grouped Sorting Queue Supporting Dynamic Updates for Timer Management in High-Speed Network Interface Cards}, 
+  year={2026},
+  volume={75},
+  number={7},
+  pages={2563-2575},
+  keywords={Broadcasting;Broadcast technology;Field programmable gate arrays;Integrated circuits;Circuits;Central Processing Unit;Circuit synthesis;Integrated circuit synthesis;Circuits and systems;Application specific integrated circuits;Priority queue;timer queue;systolic arrays},
+  doi={10.1109/TC.2026.3688849}
+  }
+
 
 This directory holds a frozen revision of the UIFO scheduling structure under the `piuo` project (`uifo_top3`, v1.5, Code Freezed). The v1.5 revision splits the original single enqueue port into two independent paths:
 
