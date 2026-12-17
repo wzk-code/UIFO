@@ -3,8 +3,9 @@
 UIFO (Update in and First out / class-level dynamic reordering programmable packet scheduler), version 3.1 — RTL design and QuestaSim simulation directory.
 
 **Paper:**
-If you use Coyote, please cite us:
+If you use UIFO, please cite us:
 UIFO: Programmable Packet Scheduling with Class-Level Dynamic Reordering, Computer Networks.
+
 @article{WANG2027112988,
 title = {UIFO: Programmable packet scheduling with class-level dynamic reordering},
 journal = {Computer Networks},
@@ -19,6 +20,7 @@ keywords = {Programmable packet scheduling, Dynamic reordering, Hardware schedul
 }
 
 A Grouped Sorting Queue Supporting Dynamic Updates for Timer Management in High-Speed Network Interface Cards, IEEE transactions on Computers.
+
 @ARTICLE{11501942,
   author={Wang, Zekun and Yue, Binghao and Pan, Weitao and Shi, Jiangyi and Hao, Yue},
   journal={IEEE Transactions on Computers}, 
